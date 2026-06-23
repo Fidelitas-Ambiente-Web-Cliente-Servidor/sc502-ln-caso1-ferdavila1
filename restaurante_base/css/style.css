@@ -1,0 +1,72 @@
+:root {
+  --primario: #2C3E50;
+  --secundario: #E67E22;
+  --fondo: #FAF8F5;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  color: #333;
+
+  background: linear-gradient(
+    135deg,
+    #eaf6ee 0%,
+    #f3fbf6 50%,
+    #eaf6ee 100%
+  );
+}
+header {
+  background: var(--primario);
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+button {
+  background: var(--secundario);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.card-plato {
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.2s;
+}
+
+.card-plato:hover {
+  transform: translateY(-5px);
+}
+
+.card-plato h5 {
+  color: var(--primario);
+}
+
+.error-campo {
+  color: red;
+  font-size: 13px;
+}
+
+.fila-reserva.resaltado {
+  background: #FFF3CD;
+}
+
+.resumen-reservas {
+  background: white;
+  padding: 15px;
+  border-left: 5px solid var(--primario);
+}
+
+.active-filter {
+  background: var(--primario) !important;
+}
